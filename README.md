@@ -7,7 +7,7 @@
 - 🎓 BCA Student at Amity University Ranchi, Jharkhand
 - 🤖 Developed **Jarvis AI Assistant (Python Version)** with Voice Recognition, Face Detection & Automation
 - 🌐 Built **Jarvis Web Version** – A Full Stack AI Voice Assistant using React & FastAPI with real-time chat and speech interaction
-- 🗄️ Created **Java + JDBC Project** with Insert, Delete & Database Connectivity
+- 🗄️ Created **Java + JDBC Project** with Insert & Database Connectivity
 - 💡 Passionate about AI, Full Stack Development & Smart Automation
 
 
