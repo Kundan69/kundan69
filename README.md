@@ -1,48 +1,107 @@
-<h1 align="center">Hi 👋, I'm Kundan Thakur</h1>
-<h3 align="center">BCA Student | Full Stack Developer | AI Enthusiast 🚀</h3>
+<h1 align="center">Hi 👋, I'm Kundan Kumar Thakur</h1>
+
+<h3 align="center">
+AI Engineer • Full Stack Developer • Cybersecurity Research Intern
+</h3><p align="center">
+Building AI-powered Cybersecurity & Accessibility Solutions 🚀
+</p>---
+
+👨‍💻 About Me
+
+- 🎓 BCA Student at Amity University Jharkhand (CGPA: 8.03)
+- 🔬 Research & Innovation Intern at Cyber Peace Foundation (June 2026 – August 2026)
+- 🤖 Building DeepTrust AI, a multimodal AI platform for detecting Deepfake Images, Videos, Documents and AI-generated Text.
+- 👁️ Developing VissionAssistAI, an AI-powered Screen Reader to improve accessibility for visually impaired users.
+- 🌐 Redesigned Cyber Challenge and CyberPeace Global websites using modern frontend technologies.
+- 💻 Passionate about Artificial Intelligence, Computer Vision, Full Stack Development and Cybersecurity.
 
 ---
 
-## 👨‍💻 About Me
-- 🎓 BCA Student at Amity University Ranchi, Jharkhand
-- 🤖 Developed **Jarvis AI Assistant (Python Version)** with Voice Recognition, Face Detection & Automation
-- 🌐 Built **Jarvis Web Version** – A Full Stack AI Voice Assistant using React & FastAPI with real-time chat and speech interaction
-- 🗄️ Created **Java + JDBC Project** with Insert & Database Connectivity
-- 💡 Passionate about AI, Full Stack Development & Smart Automation
+🚀 Tech Stack
+
+💻 Languages
+
+Java • Python • JavaScript • SQL
+
+⚡ Frontend
+
+React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
+
+🔥 Backend
+
+Spring Boot • Node.js • Express.js • JDBC • REST APIs
+
+🤖 AI / Machine Learning
+
+Deep Learning • Computer Vision • EfficientNet-B0 • EfficientNet-B3 • ResNet50 • DINOv2 • Hugging Face
+
+🗄 Database
+
+MySQL
+
+🛠 Tools
+
+Git • GitHub • VS Code • IntelliJ IDEA • Postman
+
+---
+
+🧠 Featured Projects
+
+🤖 DeepTrust AI
+
+Multimodal AI platform for detecting Deepfake Images, Videos, Documents and AI-generated Text using Deep Learning models.
+
+---
+
+👁️ VissionAssistAI
+
+AI-powered Screen Reader designed to improve accessibility through intelligent content understanding.
+
+---
+
+🚚 Smart Delivery Allocation Engine
+
+Priority-based delivery allocation platform built using Greedy Algorithm with REST APIs and analytics dashboard.
+
+---
+
+🌐 Cyber Challenge
+
+Modern responsive website redesign developed during Cyber Peace Foundation Internship.
+
+---
+
+🌐 CyberPeace Global
+
+Complete frontend redesign with improved UI/UX and responsiveness.
+
+---
+
+🤖 Jarvis Web
+
+Iron Man inspired AI Assistant built with React, Python and Voice Interaction.
+
+---
+
+📊 GitHub Stats
+
+- 🔥 Building AI + Cybersecurity Projects
+- 💻 Practicing Data Structures & Algorithms using Java
+- 🚀 Learning Production-grade AI Systems
+- 🌱 Exploring Spring Boot, Next.js and Advanced Computer Vision
+
+---
+
+📫 Connect With Me
+
+📧 Email: kundanthakur2923x@gmail.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/kundan-kumar-thakur-574523328
 
 
 ---
 
-## 🚀 Tech Stack
-
-### 💻 Frontend
-HTML | CSS | JavaScript | React
-
-### ⚙ Backend
-Python | Java | Node.js
-
-### 🗄 Database
-MySQL (JDBC Connectivity)
-
-### 🛠 Tools
-Git | GitHub | VS Code
-
-## 🚀 Tech Stack
-
-### 💻 Languages & Frameworks
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,java,nodejs,mysql,git,github,vscode" />
+<p align="center">
+⭐ Turning Research into Real-World AI Solutions ⭐
 </p>
-
----
-
-## 🔥 Featured Projects
-- 🤖 Jarvis AI (Python + Voice + Face Detection)
-- 🌐 Jarvis Web (React Based AI Interface)
-- 🗄️ Java JDBC CRUD System
-
----
-
-## 📫 Connect With Me
-- 📧 Email: kundanthakur2923x@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/kundan-kumar-thakur-574523328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
