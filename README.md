@@ -1,107 +1,30 @@
-<h1 align="center">Hi 👋, I'm Kundan Kumar Thakur</h1>
+<p align="center"><img src="assets/banner.svg" alt="banner" width="100%"></p>
 
-<h3 align="center">
-AI Engineer • Full Stack Developer • Cybersecurity Research Intern
-</h3><p align="center">
-Building AI-powered Cybersecurity & Accessibility Solutions 🚀
-</p>---
+### ■ about
+```text
+$ git log --graph
+* 0c7cb47 (HEAD -> main) shipping portfolio #4, a scroll-driven site for a product
+* 56bc3c6 learning Three.js shaders for hero backgrounds
+* d9c648b built 3 portfolio sites in my first week of the series
+* 8a8c796 started filming every build for Instagram
+* 52965e8 init: full stack developer, India
+```
+<!-- Edit the lines above: one commit per milestone. Keep only what is true. -->
 
-👨‍💻 About Me
+### ■ projects
+```text
+$ gh repo list --pinned
+```
+| repo | what it does |
+|---|---|
+| [**red-room-portfolio**](https://github.com/Kundan69/red-room-portfolio) | a red-room site with a glass-pane wall |
+<!-- Add a project: copy the row above, paste it directly under it (outside this comment), then change name, link and text. -->
 
-- 🎓 BCA Student at Amity University Jharkhand (CGPA: 8.03)
-- 🔬 Research & Innovation Intern at Cyber Peace Foundation (June 2026 – August 2026)
-- 🤖 Building DeepTrust AI, a multimodal AI platform for detecting Deepfake Images, Videos, Documents and AI-generated Text.
-- 👁️ Developing VissionAssistAI, an AI-powered Screen Reader to improve accessibility for visually impaired users.
-- 🌐 Redesigned Cyber Challenge and CyberPeace Global websites using modern frontend technologies.
-- 💻 Passionate about Artificial Intelligence, Computer Vision, Full Stack Development and Cybersecurity.
+<img src="assets/stack.svg" alt="stack" width="100%">
+<img src="assets/stats.svg" alt="stats" width="100%">
+<img src="assets/streak.svg" alt="streak" width="100%">
 
----
-
-🚀 Tech Stack
-
-💻 Languages
-
-Java • Python • JavaScript • SQL
-
-⚡ Frontend
-
-React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
-
-🔥 Backend
-
-Spring Boot • Node.js • Express.js • JDBC • REST APIs
-
-🤖 AI / Machine Learning
-
-Deep Learning • Computer Vision • EfficientNet-B0 • EfficientNet-B3 • ResNet50 • DINOv2 • Hugging Face
-
-🗄 Database
-
-MySQL
-
-🛠 Tools
-
-Git • GitHub • VS Code • IntelliJ IDEA • Postman
-
----
-
-🧠 Featured Projects
-
-🤖 DeepTrust AI
-
-Multimodal AI platform for detecting Deepfake Images, Videos, Documents and AI-generated Text using Deep Learning models.
-
----
-
-👁️ VissionAssistAI
-
-AI-powered Screen Reader designed to improve accessibility through intelligent content understanding.
-
----
-
-🚚 Smart Delivery Allocation Engine
-
-Priority-based delivery allocation platform built using Greedy Algorithm with REST APIs and analytics dashboard.
-
----
-
-🌐 Cyber Challenge
-
-Modern responsive website redesign developed during Cyber Peace Foundation Internship.
-
----
-
-🌐 CyberPeace Global
-
-Complete frontend redesign with improved UI/UX and responsiveness.
-
----
-
-🤖 Jarvis Web
-
-Iron Man inspired AI Assistant built with React, Python and Voice Interaction.
-
----
-
-📊 GitHub Stats
-
-- 🔥 Building AI + Cybersecurity Projects
-- 💻 Practicing Data Structures & Algorithms using Java
-- 🚀 Learning Production-grade AI Systems
-- 🌱 Exploring Spring Boot, Next.js and Advanced Computer Vision
-
----
-
-📫 Connect With Me
-
-📧 Email: kundanthakur2923x@gmail.com
-
-💼 LinkedIn:
-https://www.linkedin.com/in/kundan-kumar-thakur-574523328
-
-
----
-
-<p align="center">
-⭐ Turning Research into Real-World AI Solutions ⭐
-</p>
+<!-- Add your real handles, then move these lines outside the comment.
+### ■ connect
+[Instagram](https://instagram.com/YOURHANDLE) · [LinkedIn](https://linkedin.com/in/YOURHANDLE)
+-->
