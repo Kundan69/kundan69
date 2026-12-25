@@ -13,10 +13,10 @@ from pathlib import Path
 CONFIG = {
     "username": "Kundan69",
     "display_name": "KUNDAN",          # shown as big pixel letters (A-Z, 0-9)
-    "tagline": "Developer who builds things for the web",
-    "location": "India",
+    "tagline": "Aspiring System Engineer | AI, Cybersecurity & Full Stack",
+    "location": "Ranchi, India",
     "avatar": "assets/avatar.png",       # square photo; pixelated into red squares
-    "stack": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python", "Git"],
+    "stack": ["Python", "Java", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "FastAPI"],
 }
 MIN_STAT = 5
 # ------------------------------------------------------------------ THEME
@@ -24,7 +24,7 @@ BG = "#0d1117"
 REDS = ["#1f0a0d", "#5a1119", "#97131f", "#d4182a", "#ff4455"]   # dark -> bright
 TEXT = "#e6edf3"
 MUTED = "#8b949e"
-FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 OUT = Path("assets")
 
 # ------------------------------------------------------------------ 5x7 PIXEL FONT
