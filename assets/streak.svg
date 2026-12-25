@@ -375,5 +375,5 @@
 <text x="750" y="100" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">current streak (days)</text>
 <text x="750" y="140" font-size="34" fill="#e6edf3" font-weight="bold" text-anchor="start">4</text>
 <text x="750" y="160" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start">longest streak (days)</text>
-<text x="24" y="180" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">65 contributions in the last year</text>
+<text x="24" y="180" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">66 contributions in the last year</text>
 </svg>
